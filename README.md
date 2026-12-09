@@ -49,17 +49,21 @@
 </table>
 
 ---
-
 ### 🐍 Contribution Activity
 
 <div align="center">
-  <!-- Activity Graph (Reliable Render/Railway mirror) -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DilmiSevindi&theme=react-dark&bg_color=0D1117&color=A855F7&line=9333EA&point=E9D5FF&area=true&hide_border=true" alt="Activity Graph" />
-  <br /><br />
-  <!-- Profile Details & Top Languages Summary Card (Reliable Heroku/Vercel mirror) -->
+  <!-- 3. Animated Contribution Snake -->
+  <img src="https://raw.githubusercontent.com/DilmiSevindi/DilmiSevindi/output/github-snake-dark.svg" alt="Contribution Snake" />
+  
+  <!-- 1. Profile Details + Yearly Contribution Graph -->
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DilmiSevindi&theme=tokyonight" alt="Profile Details" />
   <br /><br />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DilmiSevindi&theme=tokyonight" alt="Repos per Language" />
 
-  <img src="https://raw.githubusercontent.com/DilmiSevindi/DilmiSevindi/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
+  <!-- 2. Top Languages & Productive Time Side-by-Side -->
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DilmiSevindi&theme=tokyonight" alt="Repos per Language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=DilmiSevindi&theme=tokyonight&utcOffset=5.5" alt="Productive Time" />
+  <br /><br />
+
+</div>
+
 </div>
