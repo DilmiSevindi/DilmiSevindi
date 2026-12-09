@@ -1,7 +1,7 @@
-<!-- ROW 1: HERO SECTION (Greeting & Socials Left | Coding Illustration Right) -->
+<!-- ROW 1: HERO SECTION -->
 <table>
   <tr>
-    <td width="55%" valign="middle">
+    <td width="58%" valign="middle">
       <h1>Hi, I'm <a href="https://dilmi-portfolio.vercel.app">Dilmi Sevindi</a> 👋</h1>
       <p>
         <b>Full-Stack & Mobile Software Engineer</b> | Turning ideas into clean, scalable & user-friendly software experiences 💜
@@ -22,14 +22,13 @@
         </a>
       </p>
     </td>
-    <td width="45%" align="center" valign="middle">
-      <!-- Upload your coding girl image as hero.png in your GitHub profile repo -->
-      <img src="./hero.png" width="100%" alt="Developer Coding at Night" />
+    <td width="42%" align="center" valign="middle">
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=1000&color=A855F7&center=true&vCenter=true&multiline=true&width=340&height=160&lines=BSc+(Hons)+Software+Engineering;Android+%7C+Java+EE+%7C+Spring+Boot;Next.js+%7C+TypeScript+%7C+Firebase;Open+to+2026+Internships+%F0%9F%9A%80" alt="Developer Highlights" />
     </td>
   </tr>
 </table>
 
-<!-- ROW 2: ABOUT ME (Left) & TECH STACK (Right) -->
+<!-- ROW 2: ABOUT ME & TECH STACK -->
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -53,26 +52,21 @@
   </tr>
 </table>
 
-<!-- ROW 3: GITHUB STREAK & TROPHIES -->
+<!-- ROW 3: WORKING GITHUB STREAK & FEATURED PROJECTS -->
 <table>
   <tr>
     <td width="50%" valign="middle" align="center">
       <h3>🔥 GitHub Streak</h3>
       <img src="https://github-readme-streak-stats.herokuapp.com/?user=dilmisevindi&theme=shades-of-purple&hide_border=true&background=0D1117&ring=A855F7&fire=A855F7&currStreakLabel=A855F7" width="100%" alt="GitHub Streak Stats" />
     </td>
-    <td width="50%" valign="middle" align="center">
-      <h3>🏆 GitHub Trophies</h3>
-      <img src="https://github-profile-trophy.vercel.app/?username=dilmisevindi&theme=onestar&no-frame=true&no-bg=true&row=2&column=3" width="100%" alt="GitHub Trophies" />
-    </td>
-  </tr>
-</table>
-
-<!-- ROW 4: FULL-WIDTH CONTRIBUTION GRAPH -->
-<table>
-  <tr>
-    <td width="100%" valign="top">
-      <h3>📈 Contribution Graph</h3>
-      <img src="https://github-readme-activity-graph.vercel.app/graph?username=dilmisevindi&bg_color=0D1117&color=A855F7&line=9333EA&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution Graph" />
+    <td width="50%" valign="top">
+      <h3>🚀 Featured Projects</h3>
+      <ul>
+        <li><b>Gaman Up:</b> Multi-platform smart bus booking ecosystem (Android Java, Firebase, Maps API, Spring Boot).</li>
+        <li><b>Developer Portfolio:</b> Interactive dark-mode showcase built with Next.js, TypeScript, Tailwind & Sanity CMS.</li>
+        <li><b>GlobalTrade-SCM:</b> Enterprise Java EE / Jakarta EE supply chain system with EJB, JPA & MySQL.</li>
+        <li><b>AI Lie Detector & Question Gen:</b> Interactive AI apps built with Next.js & Google Gemini API.</li>
+      </ul>
     </td>
   </tr>
 </table>
