@@ -70,3 +70,11 @@
     </td>
   </tr>
 </table>
+<table>
+  <tr>
+    <td width="100%" align="center">
+      <h3>🐍 Contribution Activity</h3>
+      <img src="https://raw.githubusercontent.com/dilmisevindi/dilmisevindi/output/github-snake-dark.svg" width="100%" alt="Contribution Snake" />
+    </td>
+  </tr>
+</table>
