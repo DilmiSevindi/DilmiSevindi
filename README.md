@@ -85,7 +85,7 @@
 ## 🐍 Contribution Snake
 
 <p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/DilmiSevindi/DilmiSevindi/output/github-snake-dark.svg" alt="Contribution Snake" />
+  <img width="100%" src="https://raw.githubusercontent.com/DilmiSevindi/DilmiSevindi/output/github-contribution-grid-snake.svg" alt="Animated neon pink contribution snake" />
 </p>
 
 ---
@@ -93,8 +93,13 @@
 ## 💌 Let's Connect
 
 <p align="center">
-  <a href="https://dilmi-portfolio.vercel.app/">Visit my portfolio</a> ·
-  <a href="https://www.linkedin.com/in/dilmi-sevindi">Connect on LinkedIn</a>
+  <a href="https://dilmi-portfolio.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Visit_My_Portfolio-EC4899?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D0818" alt="Visit my portfolio" />
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/dilmi-sevindi" target="_blank">
+    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-A855F7?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D0818" alt="Connect on LinkedIn" />
+  </a>
 </p>
 
 <p align="center">
