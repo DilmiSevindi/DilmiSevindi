@@ -1,69 +1,58 @@
 <div align="center">
-  <h1>Hi 👋, I'm Dilmi Sevindi</h1>
-  <h3>Software Engineering Undergraduate | Full-Stack & Android Developer</h3>
-  <p>
-    Building scalable mobile apps, enterprise Java systems, and modern web experiences.
-  </p>
 
-  <p>
-    <a href="https://www.linkedin.com/in/dilmi-sevindi" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="https://dilmi-portfolio.vercel.app/" target="_blank">
-      <img src="https://img.shields.io/badge/Portfolio-9333EA?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-    </a>
-    <a href="mailto:dilmisevindi246@gmail.com">
-      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-    </a>
-  </p>
+<img src="./assets/banner.svg" alt="Dilmi Sevindi — Software Engineering Undergraduate" width="100%" />
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dilmi-sevindi)
+[![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://dilmi-portfolio.vercel.app)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DilmiSevindi)
+
 </div>
 
----
+## About me
 
-### 🛠️ Tech Stack
+I am a final-year BSc (Hons) Software Engineering undergraduate interested in building practical web, mobile and enterprise applications. I enjoy working across the full stack and exploring AI-powered applications.
+
+- Currently seeking software engineering internships and entry-level opportunities.
+- Experienced with Java, React Native, JavaScript, TypeScript, PHP and relational databases.
+- Explore my projects below or visit my portfolio.
+
+## Featured projects
+
+| Project | What I built | Technologies |
+| --- | --- | --- |
+| **[GamanUp](https://github.com/DilmiSevindi/Gaman-Up)** | Three-platform bus travel system with passenger booking, bus tracking and an owner application. | Java, Android, Firebase, Google Maps |
+| **[ChitChat](https://github.com/DilmiSevindi/ChitChat-Real-Time-Messaging-Platform)** | Real-time messaging platform with a mobile client and persistent backend. | React Native, TypeScript, WebSockets, Java EE, MySQL |
+| **Smartcity360** | Smart city energy data management with hierarchical infrastructure and tariff calculations. | Jakarta EE, JSP, EJB, JPA |
+| **Borcelle Sweet Cake Shop** | E-commerce system with an admin dashboard, payments and transactional emails. | PHP, MySQL, JavaScript, PayHere |
+
+## Tech stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=java,androidstudio,spring,ts,js,react,nextjs,tailwind,html,css,php,mysql,firebase,git,github,vercel" alt="Tech Stack" />
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+
 </div>
 
----
+## What I build
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🔥 GitHub Streak</h3>
-      <p align="center">
-        <img src="https://streak-stats.demolab.com?user=DilmiSevindi&theme=tokyonight&hide_border=true&background=0D1117&ring=A855F7&fire=A855F7&currStreakLabel=A855F7" alt="GitHub Streak" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🚀 Featured Projects</h3>
-      <ul>
-        <li><b>Gaman Up:</b> Multi-platform smart bus booking ecosystem (Android Java, Firebase, Maps API, Spring Boot).</li>
-        <li><b>Developer Portfolio:</b> Interactive dark-mode showcase built with Next.js, TypeScript, Tailwind & Sanity CMS.</li>
-        <li><b>GlobalTrade-SCM:</b> Enterprise Java EE / Jakarta EE supply chain system with EJB, JPA & MySQL.</li>
-        <li><b>AI Lie Detector & Question Gen:</b> Interactive AI apps built with Next.js & Google Gemini API.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+- **Full-stack web applications** — responsive interfaces and backend services.
+- **Mobile applications** — native Android and cross-platform React Native apps.
+- **Enterprise systems** — Java-based applications and database-backed workflows.
+- **AI applications** — document retrieval and AI-powered prototypes.
 
 ---
-### 🐍 Contribution Activity
 
 <div align="center">
-  <!-- 3. Animated Contribution Snake -->
-  <img src="https://raw.githubusercontent.com/DilmiSevindi/DilmiSevindi/output/github-snake-dark.svg" alt="Contribution Snake" />
-  
-  <!-- 1. Profile Details + Yearly Contribution Graph -->
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DilmiSevindi&theme=tokyonight" alt="Profile Details" />
-  <br /><br />
 
-  <!-- 2. Top Languages & Productive Time Side-by-Side -->
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DilmiSevindi&theme=tokyonight" alt="Repos per Language" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=DilmiSevindi&theme=tokyonight&utcOffset=5.5" alt="Productive Time" />
-  <br /><br />
+**Open to internships and entry-level software engineering opportunities.**
 
-</div>
+[Visit my portfolio](https://dilmi-portfolio.vercel.app) · [Connect on LinkedIn](https://www.linkedin.com/in/dilmi-sevindi)
 
 </div>
