@@ -85,7 +85,7 @@
 ## 🐍 Contribution Snake
 
 <p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/DilmiSevindi/DilmiSevindi/output/github-contribution-grid-snake.svg" alt="Animated neon pink contribution snake" />
+  <img width="100%" src="https://raw.githubusercontent.com/DilmiSevindi/DilmiSevindi/output/github-snake-dark.svg" alt="Contribution Snake" />
 </p>
 
 ---
