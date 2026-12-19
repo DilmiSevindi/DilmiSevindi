@@ -1,9 +1,15 @@
-name: Generate Neon Contribution Snake
+name: Generate Contribution Snake
 
 on:
+  # Runs automatically every 24 hours
   schedule:
     - cron: "0 0 * * *"
+  # Allows you to run it manually from the Actions tab
   workflow_dispatch:
+  # Runs on push to main
+  push:
+    branches:
+      - main
 
 permissions:
   contents: write
@@ -11,15 +17,17 @@ permissions:
 jobs:
   generate:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
+
     steps:
-      - name: Generate snake
+      - name: Generate github-contribution-grid-snake.svg
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: DilmiSevindi
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=%23EC4899&color_dots=%230D0818,%233B1764,%237C3AED,%23A855F7,%23F9A8D4
+            dist/github-contribution-grid-snake.svg?palette=github-dark&color_snake=#38bdf8&color_dots=#0f172a,#0d9488,#14b8a6,#2dd4bf,#38bdf8
 
-      - name: Publish snake
+      - name: Push SVG to the output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
