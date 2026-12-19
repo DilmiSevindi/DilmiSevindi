@@ -1,58 +1,106 @@
-<div align="center">
+<!-- ==================== ANIMATED BANNER ==================== -->
 
-<img src="./assets/banner.svg" alt="Dilmi Sevindi — Software Engineering Undergraduate" width="100%" />
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0818,50:7C3AED,100:EC4899&height=230&section=header&text=Dilmi%20Sevindi&fontSize=60&fontColor=F5D0FE&fontAlignY=38&desc=Software%20Engineering%20%7C%20Full-Stack%20%7C%20Mobile%20%7C%20AI&descAlignY=58&descSize=17&animation=fadeIn" alt="Dilmi Sevindi neon purple and pink banner" />
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dilmi-sevindi)
-[![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://dilmi-portfolio.vercel.app)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DilmiSevindi)
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=EC4899&center=true&vCenter=true&width=600&lines=Hi%2C+I%27m+Dilmi+Sevindi+%E2%9C%A8;Full-Stack+Developer;Mobile+Application+Developer;Exploring+AI+%26+RAG+Applications" alt="Animated introduction" />
+</p>
 
-</div>
+<p align="center">
+  <a href="https://dilmi-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/dilmi-sevindi"><img src="https://img.shields.io/badge/LinkedIn-EC4899?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/DilmiSevindi"><img src="https://img.shields.io/badge/GitHub-0D0818?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
 
-## About me
-
-I am a final-year BSc (Hons) Software Engineering undergraduate interested in building practical web, mobile and enterprise applications. I enjoy working across the full stack and exploring AI-powered applications.
-
-- Currently seeking software engineering internships and entry-level opportunities.
-- Experienced with Java, React Native, JavaScript, TypeScript, PHP and relational databases.
-- Explore my projects below or visit my portfolio.
-
-## Featured projects
-
-| Project | What I built | Technologies |
-| --- | --- | --- |
-| **[GamanUp](https://github.com/DilmiSevindi/Gaman-Up)** | Three-platform bus travel system with passenger booking, bus tracking and an owner application. | Java, Android, Firebase, Google Maps |
-| **[ChitChat](https://github.com/DilmiSevindi/ChitChat-Real-Time-Messaging-Platform)** | Real-time messaging platform with a mobile client and persistent backend. | React Native, TypeScript, WebSockets, Java EE, MySQL |
-| **Smartcity360** | Smart city energy data management with hierarchical infrastructure and tariff calculations. | Jakarta EE, JSP, EJB, JPA |
-| **Borcelle Sweet Cake Shop** | E-commerce system with an admin dashboard, payments and transactional emails. | PHP, MySQL, JavaScript, PayHere |
-
-## Tech stack
-
-<div align="center">
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-
-</div>
-
-## What I build
-
-- **Full-stack web applications** — responsive interfaces and backend services.
-- **Mobile applications** — native Android and cross-platform React Native apps.
-- **Enterprise systems** — Java-based applications and database-backed workflows.
-- **AI applications** — document retrieval and AI-powered prototypes.
+<p align="center">
+  <img src="https://img.shields.io/badge/Open_to_Internships-EC4899?style=for-the-badge&logo=heart&logoColor=white" alt="Open to internships" />
+</p>
 
 ---
 
-<div align="center">
+## 🌸 About Me
 
-**Open to internships and entry-level software engineering opportunities.**
+- 🎓 Final-year BSc (Hons) Software Engineering undergraduate.
+- 💻 I build full-stack web, mobile and enterprise applications.
+- 🤖 I explore AI-powered applications and Retrieval-Augmented Generation (RAG).
+- 📱 I work with Android Java, React Native and Expo.
+- 🌱 Currently learning Docker, AWS and Linux.
+- 💌 Open to software engineering, full-stack, mobile and QA internships.
 
-[Visit my portfolio](https://dilmi-portfolio.vercel.app) · [Connect on LinkedIn](https://www.linkedin.com/in/dilmi-sevindi)
+---
 
-</div>
+## 💜 Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,python,js,ts,php,html,css&theme=dark" alt="Programming languages" />
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,spring,flask&theme=dark" alt="Frameworks" />
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=androidstudio,postgres,mysql,firebase,supabase,aws&theme=dark" alt="Mobile, databases and cloud" />
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,linux,postman,vscode,idea&theme=dark" alt="Development tools" />
+</p>
+
+---
+
+## 🎀 Featured Projects
+
+| Project | Highlights | Tech Stack |
+| :--- | :--- | :--- |
+| **DocuMind** | Document RAG web app for querying PDFs using vector embeddings and HNSW indexing. | `Next.js` `TypeScript` `pgvector` `Supabase` `Llama` |
+| **[AI Lie Detector (Sinhala)](https://ai-lie-detector-jade.vercel.app/)** | Interactive web app analyzing Sinhala statements with generative AI. | `Next.js` `TypeScript` `Gemini API` `Vercel` |
+| **[GamanUp](https://github.com/DilmiSevindi/Gaman-Up)** | Bus booking ecosystem with passenger and bus owner Android apps and an admin dashboard. | `Java` `Android` `Firebase` `Google Maps` `PayHere` |
+| **Smartcity360** | Smart city energy data management system using Composite and Decorator patterns. | `Jakarta EE` `JSP` `EJB` `GlassFish` |
+| **GlobalTrade-SCM** | Multi-module enterprise supply chain management application. | `Jakarta EE` `EJB` `JPA/Hibernate` `MySQL` |
+| **[ChitChat](https://github.com/DilmiSevindi/ChitChat-Real-Time-Messaging-Platform)** | Real-time messaging platform with a mobile client and persistent backend. | `React Native` `Expo` `Java` `WebSockets` `MySQL` |
+
+---
+
+## 📊 GitHub Stats & Charts
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=DilmiSevindi&show_icons=true&bg_color=0D0818&title_color=EC4899&text_color=E9D5FF&icon_color=A855F7&border_color=7C3AED" alt="GitHub statistics" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DilmiSevindi&layout=compact&langs_count=8&bg_color=0D0818&title_color=EC4899&text_color=E9D5FF&border_color=7C3AED" alt="Most used languages" />
+</p>
+
+<p align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=DilmiSevindi&background=0D0818&border=7C3AED&ring=EC4899&fire=F472B6&currStreakLabel=EC4899&sideLabels=C4B5FD&dates=E9D5FF&currStreakNum=F9A8D4&sideNums=E9D5FF" alt="GitHub contribution streak" />
+</p>
+
+---
+
+## 📈 Contribution Activity
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=DilmiSevindi&bg_color=0D0818&color=E9D5FF&line=EC4899&point=C4B5FD&area=true&area_color=7C3AED&custom_title=Contribution%20Activity&border_color=7C3AED" alt="Contribution activity graph" />
+</p>
+
+---
+
+## 🐍 Contribution Snake
+
+<p align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/DilmiSevindi/DilmiSevindi/output/github-contribution-grid-snake.svg" alt="Animated neon pink contribution snake" />
+</p>
+
+---
+
+## 💌 Let's Connect
+
+<p align="center">
+  <a href="https://dilmi-portfolio.vercel.app/">Visit my portfolio</a> ·
+  <a href="https://www.linkedin.com/in/dilmi-sevindi">Connect on LinkedIn</a>
+</p>
+
+<p align="center">
+  ✨ Thanks for visiting my profile! ✨
+</p>
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EC4899,50:7C3AED,100:0D0818&height=100&section=footer" alt="Neon galaxy footer" />
+</p>
