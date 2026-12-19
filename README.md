@@ -77,7 +77,7 @@
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=DilmiSevindi&bg_color=0D0818&color=E9D5FF&line=EC4899&point=C4B5FD&area=true&area_color=7C3AED&custom_title=Contribution%20Activity&border_color=7C3AED" alt="Contribution activity graph" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DilmiSevindi&theme=tokyonight" alt="Contribution Activity Graph" />
 </p>
 
 ---
